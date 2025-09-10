@@ -1,0 +1,56 @@
+<html>
+<body bgcolor="orange">
+<head>
+<style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+li {
+  float: left;
+}
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+li a:hover {
+  background-color: #111;
+}
+</
+</style>
+</head>
+<div style="position:absolute;right:0px;top:0px;width:40%;height:100%;">
+<img src="PP.PNG" style="position:absolute;right:0px;top:0px;width:200px;height:200px;" >
+
+<h1 color:'red'>Pavan Reddy</h1>
+</div>
+<div style="position:absolute;left:0px;top:200px;width:100%;height:25%;" >
+<body>
+<ul>
+<li><a class="active" href="profile1.html">Personal Details</a></li>
+<li><a href="profile2.html">Education Details</a></li>
+<li><a href="profile3.html">Courses Completed</a></li>
+<li><a href="hobbies.html">Hobbies</a></li>
+</ul>
+</body>
+</div>
+<div style="position:absolute;left:10%;top:250;height:25%">
+<tr>
+<h2>Hobbies</h2>
+<ol type ='i' >
+<li> Reading Books</li><br>
+<li> Playing Cricket</li><br>
+<li> Watching Movies</li>
+</tr>
+</ol>
+</div>
+
+
+</body>
+</html>
